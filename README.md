@@ -341,8 +341,3 @@ Access your traces at [cloud.langfuse.com](https://cloud.langfuse.com) after run
 | **Total (no retry)** | **~$0.013** | **~$0.027** |
 | **Total (2 retries)** | **~$0.037** | **~$0.079** |
 
-All costs are tracked per-run in Langfuse.
-# creative-ops-agent
-# creativeops-agent
-# creativeops-agent
-# creativeops-agent
